@@ -3,14 +3,13 @@
 /* 你的手寫字體 */
 @font-face {
     font-family: 'Merge';
-    src: url('../fonts/Merge.ttf') format('truetype');
+    src: url('../fonts/Merge_L.ttf') format('truetype');
     font-display: swap;
 }
 
 @font-face {
-    font-family: 'annieFm_expand';
-    src: url('../fonts/annieFm_expand.woff2') format('woff2'),
-         url('../fonts/annieFm_expand.ttf') format('truetype');
+    font-family: 'Merge';
+    src: url('../fonts/Merge_G.ttf') format('truetype');
     font-display: swap;
 }
 
