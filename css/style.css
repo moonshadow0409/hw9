@@ -2,13 +2,13 @@
 
 /* 你的手寫字體 */
 @font-face {
-    font-family: 'Merge';
+    font-family: 'Merge_Cao';
     src: url('../fonts/Merge_L.ttf') format('truetype');
     font-display: swap;
 }
 
 @font-face {
-    font-family: 'Merge';
+    font-family: 'Merge_Zheng';
     src: url('../fonts/Merge_G.ttf') format('truetype');
     font-display: swap;
 }
@@ -45,7 +45,7 @@ body { margin: 0; padding: 24px clamp(12px, 3vw, 40px); }
     margin: 0 auto;
     padding: 0 8px;
 
-    font-family: 'Merge', 'annieFm_expand', sans-serif;
+    font-family: 'Merge_Cao', 'Merge_Zheng', sans-serif;
     font-size: clamp(14px, 1.3vw, 18px);
     font-weight: 700;
 
@@ -62,8 +62,8 @@ body { margin: 0; padding: 24px clamp(12px, 3vw, 40px); }
 .expand {
     color: #222;
     font-family:
-        'Merge',
-        'annieFm_expand',
+        'Merge_Cao',
+        'Merge_Zheng',
         sans-serif;
     font-size: 48pt;
     line-height: 1.3;
